@@ -1,0 +1,18 @@
+{
+  "forecast_wape_14d": 0.034758951520646106,
+  "base_capacity": 41239.44617486338,
+  "cost_saving_vs_reorder_point": {
+    "0.9": {
+      "forecast_rule": 0.08241247853065348,
+      "forecast_optimizer": 0.07161330936767507
+    },
+    "1.0": {
+      "forecast_rule": 0.13976945057076318,
+      "forecast_optimizer": 0.13598660375556937
+    },
+    "1.2": {
+      "forecast_rule": 0.21403036395208985,
+      "forecast_optimizer": 0.21375114761671488
+    }
+  }
+}
