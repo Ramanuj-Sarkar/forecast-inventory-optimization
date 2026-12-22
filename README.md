@@ -13,10 +13,10 @@ Policies: `reorder_point` (90-day average, no model), `forecast_rule` (LightGBM 
 Cost saving against `reorder_point`, mean of one fixed and three random lead-time runs:
 
 | Capacity | Rule, store 1 | Optimizer, store 1 | Rule, store 2 | Optimizer, store 2 |
-|---|---|---|---|---|
-| 0.9× | 8.2% | 7.2% | 9.0% | 8.1% |
-| 1.0× | 14.0% | 13.6% | 15.1% | 14.6% |
-| 1.2× | 21.4% | 21.4% | 22.4% | 22.3% |
+|----------|---------------|--------------------|---------------|--------------------|
+| 0.9×     | 8.2%          | 7.2%               | 9.0%          | 8.1%               |
+| 1.0×     | 14.0%         | 13.6%              | 15.1%         | 14.6%              |
+| 1.2×     | 21.4%         | 21.4%              | 22.4%         | 22.3%              |
 
 **The optimizer does not beat the simple forecast rule.** The saving comes from the forecast.
 
